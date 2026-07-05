@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-plane"></i>
+            <span>TravelX</span>
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <i class="fa-solid fa-plane"></i>
+                Flights
+            </li>
+
+            <li>
+                <i class="fa-solid fa-hotel"></i>
+                Hotels
+            </li>
+
+            <li>
+                <i class="fa-solid fa-car"></i>
+                Cars
+            </li>
+
+            <li>
+                <i class="fa-solid fa-ticket"></i>
+                Bookings
+            </li>
+
+            <li>
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main>
+
+        <header>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search destination...">
+            </div>
+
+            <div class="profile">
+
+                <i class="fa-regular fa-bell"></i>
+                <button id="themeToggle" class="theme-btn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <img src="https://i.pravatar.cc/150?img=12" alt="">
+
+                <div>
+                    <h4>Dolly Dongre</h4>
+                    <small>Traveler</small>
+                </div>
+
+            </div>
+
+        </header>
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <h1>Explore The World ✈️</h1>
+
+                <p>
+                    Book flights, hotels and adventures from one beautiful dashboard.
+                </p>
+
+                <button>Book Now</button>
+
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900" alt="Travel">
+
+        </section>
+
+        <section class="stats">
+
+            <div class="card">
+                <i class="fa-solid fa-plane"></i>
+                <h2>248</h2>
+                <p>Flights</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-hotel"></i>
+                <h2>186</h2>
+                <p>Hotels</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-users"></i>
+                <h2>8.5K</h2>
+                <p>Customers</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-wallet"></i>
+                <h2>$84K</h2>
+                <p>Revenue</p>
+            </div>
+
+        </section>
+
+        <section class="flight-search">
+
+            <h2>Search Flights ✈️</h2>
+
+            <div class="flight-form">
+
+                <div class="input-box">
+                    <label>From</label>
+                    <input type="text" placeholder="New Delhi">
+                </div>
+
+                <div class="input-box">
+                    <label>To</label>
+                    <input type="text" placeholder="Dubai">
+                </div>
+
+                <div class="input-box">
+                    <label>Departure</label>
+                    <input type="date">
+                </div>
+
+                <div class="input-box">
+                    <label>Passengers</label>
+                    <select>
+                        <option>1 Adult</option>
+                        <option>2 Adults</option>
+                        <option>3 Adults</option>
+                        <option>Family</option>
+                    </select>
+                </div>
+
+                <button class="search-btn">
+                    Search Flight
+                </button>
+
+            </div>
+
+        </section>
+        <section class="flight-deals">
+
+            <h2>Top Flight Deals 🔥</h2>
+
+            <div class="deals-grid">
+
+                <div class="deal-card">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800" alt="">
+                    <h3>New Delhi → Dubai</h3>
+                    <p>Starting from <strong>$249</strong></p>
+                    <button>Book Now</button>
+                </div>
+
+                <div class="deal-card">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800" alt="">
+                    <h3>Mumbai → Paris</h3>
+                    <p>Starting from <strong>$599</strong></p>
+                    <button>Book Now</button>
+                </div>
+
+                <div class="deal-card">
+                    <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?w=800" alt="">
+                    <h3>Bengaluru → Maldives</h3>
+                    <p>Starting from <strong>$899</strong></p>
+                    <button>Book Now</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="hotels">
+
+            <h2>Luxury Hotels 🏨</h2>
+
+            <div class="hotel-grid">
+
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="">
+                    <div class="hotel-info">
+                        <h3>Taj Palace</h3>
+                        <p>⭐⭐⭐⭐⭐ (4.9)</p>
+                        <h4>$180 / Night</h4>
+                        <button>Book Room</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800" alt="">
+                    <div class="hotel-info">
+                        <h3>Grand Resort</h3>
+                        <p>⭐⭐⭐⭐ (4.7)</p>
+                        <h4>$220 / Night</h4>
+                        <button>Book Room</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800" alt="">
+                    <div class="hotel-info">
+                        <h3>Ocean View</h3>
+                        <p>⭐⭐⭐⭐⭐ (5.0)</p>
+                        <h4>$320 / Night</h4>
+                        <button>Book Room</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="car-rental">
+
+            <h2>Rent a Car 🚗</h2>
+
+            <div class="car-grid">
+
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=900" alt="">
+                    <div class="car-info">
+                        <h3>BMW M4</h3>
+                        <p>Automatic • Petrol • 4 Seats</p>
+                        <h4>$120 / Day</h4>
+                        <button>Rent Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900" alt="">
+                    <div class="car-info">
+                        <h3>Mercedes C-Class</h3>
+                        <p>Automatic • Diesel • 5 Seats</p>
+                        <h4>$140 / Day</h4>
+                        <button>Rent Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900" alt="">
+                    <div class="car-info">
+                        <h3>Audi A6</h3>
+                        <p>Automatic • Petrol • 5 Seats</p>
+                        <h4>$160 / Day</h4>
+                        <button>Rent Now</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="chart-section">
+
+            <div class="chart-card">
+
+                <h2>Monthly Bookings</h2>
+
+                <canvas id="bookingChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <section class="destinations">
+
+            <h2>Popular Destinations</h2>
+
+            <div class="grid">
+
+                <div class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600">
+
+                    <h3>Paris</h3>
+
+                    <p>$599</p>
+
+                </div>
+
+                <div class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?w=600">
+
+                    <h3>Dubai</h3>
+
+                    <p>$449</p>
+
+                </div>
+
+                <div class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?w=600">
+
+                    <h3>Maldives</h3>
+
+                    <p>$899</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="table-card">
+
+            <h2>Recent Bookings</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+                        <th>Destination</th>
+                        <th>Status</th>
+                        <th>Price</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Emma</td>
+                        <td>Paris</td>
+                        <td class="green">Confirmed</td>
+                        <td>$540</td>
+                    </tr>
+
+                    <tr>
+                        <td>John</td>
+                        <td>Dubai</td>
+                        <td class="orange">Pending</td>
+                        <td>$430</td>
+                    </tr>
+
+                    <tr>
+                        <td>Olivia</td>
+                        <td>Maldives</td>
+                        <td class="green">Confirmed</td>
+                        <td>$890</td>
+                    </tr>
+
+                    <tr>
+                        <td>Alex</td>
+                        <td>Tokyo</td>
+                        <td class="red">Cancelled</td>
+                        <td>$720</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
